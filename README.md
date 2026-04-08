@@ -86,8 +86,7 @@
 ## 📈 Current Focus
 
 - 🧠 MLOps & ML System Design  
-- 🤖 Advanced NLP & Generative AI  
-- ⚡ DSA for placements  
+- 🤖 Advanced NLP & Generative AI
 
 ---
 
@@ -95,6 +94,3 @@
 
 - 💼 LinkedIn: https://www.linkedin.com/in/prabhjot-singh-b3538124b/
 
----
-
-⭐ *Focused on building real-world ML systems and intelligent applications.*
